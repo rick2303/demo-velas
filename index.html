@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velas Alba · Velas artesanales en Miami</title>
+<meta name="description" content="Velas de soya hechas a mano en Miami. Catálogo, precios y pedidos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f1ea;--ink:#2b211c;--muted:#7a6a5f;--accent:#b5653b;--card:#fffaf5;--line:#e8dccf}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo{background:var(--ink);color:#f7f1ea;text-align:center;font-size:13px;padding:8px 12px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-family:Fraunces,serif;font-size:24px;font-weight:600;letter-spacing:.5px}
+nav a{margin-left:22px;text-decoration:none;font-size:15px;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 70px}
+.hero h1{font-family:Fraunces,serif;font-size:clamp(36px,5vw,58px);line-height:1.08;font-weight:600}
+.hero p{margin:18px 0 28px;color:var(--muted);font-size:18px;max-width:460px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:600}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:10px}
+.art{aspect-ratio:4/5;border-radius:28px;background:radial-gradient(circle at 50% 30%,#ffd9a8 0 8%,transparent 9%),radial-gradient(ellipse at 50% 34%,#ffb86b55 0 22%,transparent 40%),linear-gradient(180deg,#e9d8c6,#d9c2aa);position:relative;overflow:hidden}
+.art:after{content:"";position:absolute;left:28%;right:28%;bottom:12%;height:46%;background:linear-gradient(180deg,#fbf3ea,#efe1d1);border-radius:18px 18px 10px 10px;box-shadow:0 20px 40px #6b4a3233}
+.art:before{content:"";position:absolute;left:49.4%;top:36%;width:1.2%;height:7%;background:#3a2a22;z-index:2;border-radius:2px}
+section{padding:60px 0}
+h2{font-family:Fraunces,serif;font-size:36px;font-weight:600;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.swatch{height:180px}
+.card div.b{padding:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{color:var(--muted);font-size:14px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;align-items:center}
+.price{font-weight:600;font-size:18px}
+.add{font-size:14px;text-decoration:none;border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{border-top:2px solid var(--ink);padding-top:16px}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:Fraunces,serif;font-size:28px;color:var(--accent)}
+.step h3{margin:6px 0 4px}
+.step p{color:var(--muted);font-size:15px}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px;font-family:Fraunces,serif;font-size:24px;text-align:center}
+.quote span{display:block;font-family:Inter;font-size:14px;color:var(--muted);margin-top:12px}
+footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;text-decoration:none;font-weight:600;padding:14px 20px;border-radius:999px;box-shadow:0 10px 30px #0003}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:10px}.art{max-height:340px}.grid,.steps{grid-template-columns:1fr}nav{display:none}.btn.alt{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<div class="demo">Sitio de demostración · negocio ficticio · así puede verse la página de tu negocio</div>
+<div class="wrap">
+<header><div class="logo">Velas Alba</div><nav><a href="#catalogo">Catálogo</a><a href="#pedidos">Cómo pedir</a><a href="#contacto">Contacto</a></nav></header>
+<div class="hero">
+<div>
+<h1>Velas de soya hechas a mano en Miami</h1>
+<p>Aromas suaves, mecha de algodón y 40 horas de luz. Pide por WhatsApp y recoge o recibe en casa.</p>
+<a class="btn" href="#catalogo">Ver catálogo</a><a class="btn alt" href="#contacto">Pedir por WhatsApp</a>
+</div>
+<div class="art" role="img" aria-label="Vela encendida"></div>
+</div>
+</div>
+<section id="catalogo"><div class="wrap">
+<h2>Catálogo</h2><p class="sub">Precios fijos. Envío local $5 o recoge gratis.</p>
+<div class="grid">
+<div class="card"><div class="swatch" style="background:linear-gradient(135deg,#e7d3bd,#c99b74)"></div><div class="b"><h3>Vainilla y canela</h3><p>8 oz · 40 h</p><div class="row"><span class="price">$18</span><a class="add" href="#contacto">Pedir</a></div></div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(135deg,#dfe5d6,#9fb08f)"></div><div class="b"><h3>Eucalipto y menta</h3><p>8 oz · 40 h</p><div class="row"><span class="price">$18</span><a class="add" href="#contacto">Pedir</a></div></div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(135deg,#f0d9d6,#cf8f86)"></div><div class="b"><h3>Rosa y sándalo</h3><p>12 oz · 60 h</p><div class="row"><span class="price">$26</span><a class="add" href="#contacto">Pedir</a></div></div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(135deg,#efe3c8,#d4b06a)"></div><div class="b"><h3>Coco y vainilla</h3><p>12 oz · 60 h</p><div class="row"><span class="price">$26</span><a class="add" href="#contacto">Pedir</a></div></div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(135deg,#d9d4e8,#8f86b8)"></div><div class="b"><h3>Lavanda</h3><p>Set de 3 mini · 4 oz</p><div class="row"><span class="price">$30</span><a class="add" href="#contacto">Pedir</a></div></div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(135deg,#e9e2da,#a99886)"></div><div class="b"><h3>Personalizada</h3><p>Etiqueta con tu nombre o evento</p><div class="row"><span class="price">desde $35</span><a class="add" href="#contacto">Cotizar</a></div></div></div>
+</div></div></section>
+<section id="pedidos"><div class="wrap">
+<h2>Cómo pedir</h2><p class="sub">Tres pasos, sin registrarte.</p>
+<div class="steps">
+<div class="step"><h3>Elige</h3><p>Mira el catálogo y anota aroma y tamaño.</p></div>
+<div class="step"><h3>Escríbenos</h3><p>Manda tu pedido por WhatsApp; te confirmamos en minutos.</p></div>
+<div class="step"><h3>Recibe</h3><p>Paga con Zelle y recoge o recibe en casa en 1–2 días.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="quote">“Las regalé en Navidad y todos preguntaron dónde las compré.”<span>Reseña de ejemplo</span></div></div></section>
+<div class="wrap"><footer id="contacto"><span>Velas Alba · Miami, FL · Lun–Sáb 10 am–7 pm</span><span>Pagos: Zelle · Efectivo</span></footer></div>
+<a class="wa" href="#contacto">WhatsApp</a>
+</body>
+</html>
